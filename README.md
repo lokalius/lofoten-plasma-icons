@@ -9,18 +9,45 @@ This repository serves as a *complement* to the `Azure Glassy Dark Icons` reposi
 
 ## KDE
 
-```shell
-mv <Azure-Glassy-Dark-Icons>/places/64/user-trash.svg <Azure-Glassy-Dark-Icons>/places/64/backup-user-trash.svg
-mv <Azure-Glassy-Dark-Icons>/places/64/user-trash-full.svg <Azure-Glassy-Dark-Icons>/places/64/backup-user-trash-full.svg
-ln -s <Azure-Glassy-Dark-Icons>/places/24/user-trash.svg <Azure-Glassy-Dark-Icons>/places/64/user-trash.svg
-ln -s <Azure-Glassy-Dark-Icons>/places/24/user-trash-full.svg <Azure-Glassy-Dark-Icons>/places/64/user-trash-full.svg
+> 按文件名递归搜索文件夹下的文件：
+> ```murex
+> find <Path> -iname '*<Param-Str>*'
+> find <Path> -type l -iname '*<Param-Str>*' # 只搜索软链接
+> find <Path> -type f -iname '*<Param-Str>*' # 只搜索文件
+> ```
+
+### system
+
+复制`actions/48/`到目标位置后，建立链接：
+```murex
+out "$HOME/.local/share/icons/<Azure-Glassy-Dark-Icons>" -> set azure
+ln -s ./system-lock-screen.svg "$azure/actions/48/system-lock-screen-symbolic.svg"
+ln -s ./system-log-out.svg "$azure/actions/48/system-log-out-symbolic.svg"
+ln -s ./system-reboot.svg "$azure/actions/48/system-reboot-symbolic.svg"
+ln -s ./system-shutdown.svg "$azure/actions/48/system-shutdown-symbolic.svg"
+ln -s ./system-suspend.svg "$azure/actions/48/system-suspend-symbolic.svg"
+ln -s ./system-switch-user.svg "$azure/actions/48/system-switch-user-symbolic.svg"
 ```
 
-### remove symbolic
+然后从`actions`文件夹下删除原有的相关图标，包括非`symbolic`图标。
+
+### trash
+
+```murex
+out "$HOME/.local/share/icons/<Azure-Glassy-Dark-Icons>" -> set azure
+mv "$azure/places/64/user-trash.svg"
+mv "$azure/places/64/backup-user-trash.svg"
+mv "$azure/places/64/user-trash-full.svg"
+mv "$azure/places/64/backup-user-trash-full.svg"
+ln -s "$azure/places/24/user-trash.svg" "$azure/places/64/user-trash.svg"
+ln -s "$azure/places/24/user-trash-full.svg" "$azure/places/64/user-trash-full.svg"
+```
+
+### remove native
 
 1. `actions`: `notification-....svg`, `notifications-....svg`
 2. `devices`: `input-keyboard-symbolic.svg`
-3. 
+3. `categories`: `applications-other-symbolic.svg`
 
 ## Gnome
 
