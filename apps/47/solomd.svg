@@ -21,10 +21,10 @@
   </defs>
 
   <rect x="0.62" y="0.62" width="11.27" height="11.27" rx="1.55"
-        fill="#101010" stroke="url(#outerStroke)" stroke-width="0.38"/>
+        fill-opacity="0.1" stroke="url(#outerStroke)" stroke-width="0.38"/>
   <rect x="2.42" y="2.42" width="7.67" height="7.67" rx="1.28"
         transform="rotate(45 6.255367 6.25538)"
-        fill="#181818" fill-opacity="0.96"
+        fill-opacity="0.1"
         stroke="url(#innerStroke)" stroke-width="0.32"/>
 
   <g fill="url(#mark)">
