@@ -1,55 +1,29 @@
-# Azure Glassy Dark Icons
+# Lofoten Dark Icons
 
 This repository serves as a *complement* to the `Azure Glassy Dark Icons` repository by the author [L4ki](https://github.com/L4ki).
-
-## Azure Glassy Dark Icons
 
 - `KDE store`: [https://store.kde.org/p/2154036/](https://store.kde.org/p/2154036)
 - `Github`: [https://github.com/L4ki/Azure-Plasma-Themes/](https://github.com/L4ki/Azure-Plasma-Themes)
 
-## KDE
+In addition, this project integrates the following projects:
 
-> 按文件名递归搜索文件夹下的文件：
+- `places`: [Amy Dark Icons](https://store.kde.org/p/2011598)
+- `mimetypes`: [TomoOS Kokoro Icons](https://github.com/UniCone-dev/Tomo-OS-Kokoro-Desktop)
+- [Rowaita Icons](https://github.com/4e6anenk0/Rowaita-icon-theme)
+
+> recursively search for files in a folder by file name:
 > ```murex
 > find <Path> -iname '*<Param-Str>*'
-> find <Path> -type l -iname '*<Param-Str>*' # 只搜索软链接
-> find <Path> -type f -iname '*<Param-Str>*' # 只搜索文件
+> find <Path> -type l -iname '*<Param-Str>*' # only search symlink
+> find <Path> -type f -iname '*<Param-Str>*' # only search file
+> find <Path> -type f,l -iname '*<Param-Str>*'
 > ```
 
-### system
+## Install
 
-复制`actions/48/`到目标位置后，建立链接：
-```murex
-out "$HOME/.local/share/icons/<Azure-Glassy-Dark-Icons>" -> set azure
-ln -s ./system-lock-screen.svg "$azure/actions/48/system-lock-screen-symbolic.svg"
-ln -s ./system-log-out.svg "$azure/actions/48/system-log-out-symbolic.svg"
-ln -s ./system-reboot.svg "$azure/actions/48/system-reboot-symbolic.svg"
-ln -s ./system-shutdown.svg "$azure/actions/48/system-shutdown-symbolic.svg"
-ln -s ./system-suspend.svg "$azure/actions/48/system-suspend-symbolic.svg"
-ln -s ./system-switch-user.svg "$azure/actions/48/system-switch-user-symbolic.svg"
-```
+Copy this folder to `~/.local/share/icons`.
 
-然后从`actions`文件夹下删除原有的相关图标，包括非`symbolic`图标。
-
-### trash
-
-```murex
-out "$HOME/.local/share/icons/<Azure-Glassy-Dark-Icons>" -> set azure
-mv "$azure/places/64/user-trash.svg"
-mv "$azure/places/64/backup-user-trash.svg"
-mv "$azure/places/64/user-trash-full.svg"
-mv "$azure/places/64/backup-user-trash-full.svg"
-ln -s "$azure/places/24/user-trash.svg" "$azure/places/64/user-trash.svg"
-ln -s "$azure/places/24/user-trash-full.svg" "$azure/places/64/user-trash-full.svg"
-```
-
-### remove native
-
-1. `actions`: `notification-....svg`, `notifications-....svg`
-2. `devices`: `input-keyboard-symbolic.svg`
-3. `categories`: `applications-other-symbolic.svg`
-
-## Gnome
+### Gnome
 
 ```shell
 ln -s ./systemsettings.svg ./org.gnome.Settings.svg
