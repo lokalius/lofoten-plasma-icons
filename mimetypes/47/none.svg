@@ -1,8 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" height="64" width="64">
-    <path d="M11.67 56.08c0 1.71 1.71 3.42 3.417 3.42h33.996c1.709 0 3.417-1.71 3.417-3.42V27.017c0-1.71 0-1.71-1.708-3.42L35.417 8.21C34.51 7.524 33.708 6.5 32 6.5H14.917c-1.709 0-3.417 1.71-3.417 3.42z" fill="#323232" stroke="#323232"/>
-    <path fill="#807F7F" d="M15 59h34v1H15z"/>
-        <g
-      transform="scale(2 2) translate(8 11)"
-     id="g2522">     <path fill="#807F7F" d="M3 14V2h6l4 4v8H4zm1-1h8V6H9V3H4z"/>
-    </g>
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="pgF" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8190B8" />
+      <stop offset="1" stop-color="#66739C" />
+    </linearGradient>
+    <linearGradient id="bdg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A5C5ED" />
+      <stop offset="1" stop-color="#8FB6E8" />
+    </linearGradient>
+  </defs>
+  <path d="M42 24 H70 L90 44 V96 Q90 104 82 104 H46 Q38 104 38 96 V30 Q38 24 42 24Z" fill="url(#pgF)" stroke="#7C87A5" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="1" stroke-opacity=".35" />
+  <path d="M70 24 L90 44 H78 Q70 44 70 36Z" fill="#8FB6E8" opacity="0.55" />
+  <rect x="46" y="36" width="16" height="3.6" rx="1.8" fill="#7C87A5" opacity="0.45" />
+  <rect x="46" y="44" width="24" height="3.6" rx="1.8" fill="#7C87A5" opacity="0.35" />
+  <rect x="33" y="62" width="62" height="34" rx="12" fill="url(#bdg)" opacity="1" />
+  <rect x="34" y="63" width="60" height="32" rx="11" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1" />
 </svg>
